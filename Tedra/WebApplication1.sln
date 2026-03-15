@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tedra", "Tedra.csproj", "{DB68E884-45B9-48FB-8ECF-E1C55DF22380}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tedra.Foundation", "..\Tedra.Foundation\Tedra.Foundation.csproj", "{34D498A0-02EC-4420-BE1B-13069F384E8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tedra.Feature", "..\Tedra.Feature\Tedra.Feature.csproj", "{E1F0E726-45E2-4334-A753-ECC5ADA31790}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DB68E884-45B9-48FB-8ECF-E1C55DF22380}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB68E884-45B9-48FB-8ECF-E1C55DF22380}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB68E884-45B9-48FB-8ECF-E1C55DF22380}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB68E884-45B9-48FB-8ECF-E1C55DF22380}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34D498A0-02EC-4420-BE1B-13069F384E8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34D498A0-02EC-4420-BE1B-13069F384E8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34D498A0-02EC-4420-BE1B-13069F384E8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34D498A0-02EC-4420-BE1B-13069F384E8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E1F0E726-45E2-4334-A753-ECC5ADA31790}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1F0E726-45E2-4334-A753-ECC5ADA31790}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1F0E726-45E2-4334-A753-ECC5ADA31790}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1F0E726-45E2-4334-A753-ECC5ADA31790}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {52D89388-6CD7-4F83-B7DD-D756BAD7D080}
+	EndGlobalSection
+EndGlobal
